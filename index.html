@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projet Alternance - Application Cloud-Based ML</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#entreprise">Entreprise</a></li>
+            <li><a href="#mission">Mission</a></li>
+            <li><a href="#geopetrol">Notions Clés</a></li>
+            <li><a href="#analyse3d4d">3D vs 4D</a></li>
+            <li><a href="#projet">Projet</a></li>
+            <li><a href="#realisations">Réalisations</a></li>
+            <li><a href="#captures">Captures d'écran</a></li>
+            <li><a href="#perspectives">Perspectives</a></li>
+            <li><a href="#competences">Compétences</a></li>
+            <li><a href="#conclusion">Conclusion</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero">
+        <div class="hero-content">
+            
+            <div class="logos-container">
+                <img src="images/logo-polytech-nancy.png" alt="Polytech Nancy" class="institution-logo">
+                <img src="images/totalenergies-logo-rgb-png.png" alt="TotalEnergies" class="institution-logo">
+            </div>
+            
+            <h1>Application Cloud-Based avec Machine Learning</h1>
+            <p class="subtitle">Prédiction des Propriétés Élastiques & Inversion Sismique 4D</p>
+            <p class="info"><strong>EL HARRAB Hiba</strong></p>
+            <p class="info">Élève-Ingénieure | Systèmes d'Information et Réseaux</p>
+            <p class="info">Polytech Nancy - Université de Lorraine</p>
+            <p class="info">Alternance 2025-2026 • TotalEnergies CSTJFPau</p>
+            <p class="info" style="margin-top: 1rem;">
+                <strong>Tuteur Entreprise :</strong> LAFRAM Abderrahim
+            </p>
+            <p class="info">
+                <strong>Tuteur Académique :</strong> VALENCIA Mario
+            </p>
+        </div>
+    </section>
+
+    <!-- Présentation de l'Entreprise -->
+    <section id="entreprise">
+        <div class="container">
+            <h2 class="section-title">Présentation de l'Entreprise</h2>
+            <p class="section-subtitle">Centre Scientifique et Technique Jean-Féger (CSTJF)</p>
+
+            <div class="company-card fade-in">
+                <h3>🏢 TotalEnergies – CSTJF Pau</h3>
+
+                <p><strong>Entreprise :</strong> TotalEnergies S.E.</p>
+                <p><strong>Localisation :</strong> CSTJF – Avenue Larribau, 64000 Pau, France</p>
+                <p><strong>Rôle du site :</strong> Principal centre de recherche et d’innovation du groupe</p>
+
+                <br>
+
+                <p>
+                    Le Centre Scientifique et Technique Jean-Féger (CSTJF), implanté à Pau depuis 1989,
+                    constitue le cœur des activités de recherche et développement de TotalEnergies.
+                    Il rassemble environ 2 500 collaborateurs issus de plus de 60 nationalités,
+                    travaillant dans les domaines des géosciences, du calcul haute performance (HPC),
+                    de la modélisation numérique et des technologies liées à l’énergie.
+                </p>
+
+                <br>
+
+                <p>
+                    Le CSTJF joue un rôle stratégique dans l’optimisation de la production pétrolière
+                    et gazière, tout en contribuant activement au développement de solutions
+                    technologiques innovantes pour accompagner la transition énergétique.
+                </p>
+            </div>
+
+            <div class="company-card fade-in">
+                <h3>🧭 Service Monitoring & CCS</h3>
+
+                <p>
+                    Mon alternance s’effectue au sein du département <strong>Monitoring & CCS</strong>,
+                    rattaché à l’entité OneTech.
+                </p>
+
+                <p>
+                    Ce service est spécialisé dans :
+                </p>
+
+                <ul>
+                    <li>Le monitoring sismique 4D des réservoirs</li>
+                    <li>L’analyse géophysique avancée</li>
+                    <li>La caractérisation pétrophysique des puits</li>
+                    <li>Le développement d’outils numériques d’aide à la décision</li>
+                </ul>
+
+                <p>
+                    L’organisation repose sur une équipe pluridisciplinaire combinant géophysiciens,
+                    ingénieurs réservoir, data scientists et développeurs, favorisant une approche
+                    intégrée entre expertise métier et innovation technologique.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Missions -->
+    <section id="mission">
+        <div class="container">
+            <h2 class="section-title">Ma Mission en Alternance</h2>
+            <div class="company-card fade-in">
+                <h3>👩‍💻 Poste : Alternante en ingénieurie Data et Machine Learning </h3>
+                <p><strong>Service :</strong> Département Monitoring & CCS - Innovation Digitale & Géosciences</p>
+                <p><strong>Période :</strong> Septembre 2025 - Septembre 2026</p>
+                <p><strong>Lieu :</strong> TotalEnergies CSTJF Pau, France</p>
+                <br>
+                <p><strong>Missions principales :</strong></p>
+                <ul>
+                    <li>
+                        Conception et développement d’une application cloud-based
+                        intégrant des fonctionnalités avancées de Machine Learning.
+                    </li>
+
+                    <li>
+                        Prédiction des propriétés élastiques à l’échelle d’un puits pétrolier ou gazier,
+                        en alternative aux modèles pétroélastiques traditionnels fondés sur la physique.
+                    </li>
+
+                    <li>
+                        Évaluation du potentiel des techniques de Machine Learning
+                        pour l’inversion des variations de saturation et de pression
+                        à partir de données sismiques time-lapse (4D).
+                    </li>
+
+                    <li>
+                        Développement d’outils complémentaires facilitant l’interprétation
+                        et l’exploitation des résultats par les utilisateurs.
+                    </li>
+
+                    <li>
+                        Optimisation des temps d’analyse afin d’améliorer l’efficacité des investigations
+                        et renforcer l’impact direct sur les décisions opérationnelles,
+                        notamment dans des contextes à délais contraints.
+                    </li>
+
+                    <li>
+                        Mise en place d’une architecture cloud multi-utilisateurs
+                        permettant un accès simultané sans recours à une solution cloud commerciale externe.
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Notions Géopétrolières -->
+    <section id="geopetrol">
+        <div class="container">
+            <h2 class="section-title">Notions Géopétrolières Essentielles</h2>
+            <p class="section-subtitle">Concepts clés pour comprendre le projet</p>
+
+            <div class="grid">
+                <div class="card fade-in">
+                    <h3>🪨 Logs de Puits</h3>
+                    <p><strong>Définition :</strong> Mesures physiques effectuées dans les puits de forage pour caractériser les formations géologiques en profondeur.</p>
+                    <p><strong>Contenu :</strong> Porosité, perméabilité, saturation en fluides, lithologie, propriétés électriques et acoustiques des roches.</p>
+                    <p><strong>Utilité :</strong> Identifier les zones productives et optimiser l'extraction.</p>
+                </div>
+
+                <div class="card fade-in">
+                    <h3>📊 Propriétés Élastiques</h3>
+                    <p><strong>Vp (Vitesse onde P) :</strong> Vitesse des ondes de compression dans la roche (typiquement 1500-7000 m/s)</p>
+                    <p><strong>Vs (Vitesse onde S) :</strong> Vitesse des ondes de cisaillement (plus lentes que Vp)</p>
+                    <p><strong>Densité :</strong> Masse volumique de la roche (kg/m³)</p>
+                    <p><strong>K (Module de compressibilité)</strong> :
+                    Mesure la résistance de la roche à la compression volumique.
+                    Unité : GPa</p>
+
+                    <p><strong>μ (Module de cisaillement)</strong> :
+                    Mesure la résistance de la roche au cisaillement.
+                    Unité : GPa</p>
+
+                    <p><strong>M (P-wave modulus)</strong> :
+                    Module contraint lié à la propagation des ondes P.
+                    Relation : M = K + 4/3 μ
+                    Unité : GPa</p>
+
+                    <p><strong>ρ (Densité)</strong> :
+                    Masse volumique de la roche.
+                    Unité : kg/m³</p>
+                </div>
+
+                <div class="card fade-in">
+                    <h3>🌊 Sismique</h3>
+                    <p><strong>Principe :</strong> Technique d'imagerie du sous-sol utilisant des ondes sonores. On envoie des ondes qui se réfléchissent sur les différentes couches géologiques.</p>
+                    <p><strong>Résultat :</strong> Image 2D/3D du sous-sol permettant d'identifier structures et réservoirs pétroliers.</p>
+                </div>
+
+                <div class="card fade-in">
+                    <h3>🔄 Inversion Sismique 4D</h3>
+                    <p><strong>4D = 3D + Temps :</strong> Compare données sismiques prises à différents moments pour détecter les changements dans un réservoir.</p>
+                    <p><strong>Applications :</strong> Suivi de production, détection de mouvements de fluides, optimisation de l'extraction.</p>
+                    <p><strong>Avantage :</strong> Décisions en temps réel sans nouveaux forages coûteux.</p>
+                </div>
+            </div>
+
+            <div class="company-card fade-in" style="margin-top: 2rem;">
+                <h3>🎯 Objectif Global du Projet</h3>
+                <p>Prédire automatiquement les propriétés élastiques des roches à partir des logs de puits disponibles, en utilisant le machine learning. Cela permet de :</p>
+                <ul>
+                    <li>Réduire les coûts d'analyse (moins de tests en laboratoire)</li>
+                    <li>Accélérer la prise de décision (résultats en quelques secondes)</li>
+                    <li>Améliorer la précision des modèles géologiques</li>
+                    <li>Optimiser les stratégies d'exploration et de production</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Analyse 3D vs 4D -->
+    <section id="analyse3d4d">
+        <div class="container">
+            <h2 class="section-title">Analyse Sismique 3D vs 4D</h2>
+            <p class="section-subtitle">Comprendre la dimension temporelle et les variables élastiques</p>
+
+            <div class="company-card fade-in">
+                <h3>🔬 Différence Fondamentale : 3D vs 4D</h3>
+                <div class="grid" style="margin-top: 2rem;">
+                    <div class="comparison-box">
+                        <h4 style="color: var(--primary); font-size: 1.3rem; margin-bottom: 1rem;">📐 Analyse 3D (Spatiale)</h4>
+                        <ul>
+                            <li><strong>Acquisition unique :</strong> Image statique du réservoir à un instant donné.</li>
+                            <li><strong>Dimensions :</strong> X, Y, Z (profondeur).</li>
+                            <li><strong>Objectif :</strong> Cartographier la structure géologique initiale.</li>
+                            <li><strong>Information :</strong> Géométrie des couches, failles, pièges structuraux.</li>
+                            <li><strong>Limitation :</strong> Ne permet pas de suivre l’évolution du réservoir après mise en production.</li>
+                        </ul>
+                    </div>
+
+                    <div class="comparison-box">
+                        <h4 style="color: var(--accent); font-size: 1.3rem; margin-bottom: 1rem;">⏱️ Analyse 4D (Temporelle)</h4>
+                        <ul>
+                            <li><strong>Acquisitions répétées :</strong> Images du réservoir aux instants T₁, T₂, T₃…</li>
+                            <li><strong>Dimensions :</strong> X, Y, Z + Temps.</li>
+                            <li><strong>Objectif :</strong> Suivre l’évolution du réservoir pendant la production.</li>
+                            <li><strong>Information :</strong> Variations de saturation fluide et de pression.</li>
+                            <li><strong>Enjeu :</strong> Inversion des variations sismiques pour estimer les changements physiques.</li>
+                            <li><strong>Apport du ML :</strong> Accélération et automatisation de l’interprétation des signaux 4D.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="company-card fade-in" style="margin-top: 2rem;">
+                <h3>📐 Variables Élastiques Clés</h3>
+                <p style="margin-bottom: 2rem;"><strong>Ces paramètres décrivent le comportement mécanique des roches face aux contraintes :</strong></p>
+
+                <div class="variable-grid">
+                    <div class="variable-card">
+                        <h4>K – Module de Compressibilité (Bulk Modulus)</h4>
+
+                            <p><strong>Définition :</strong>
+                            Résistance du matériau à une compression volumique uniforme.</p>
+
+                            <p><strong>Relation physique :</strong>
+                            K = M - 4/3 μ</p>
+
+                            <p><strong>Unité :</strong> GPa</p>
+
+                            <p><strong>Signification :</strong></p>
+                            <ul>
+                            <li>K élevé → roche rigide, peu compressible</li>
+                            <li>K faible → roche compressible (forte porosité, présence de fluides)</li>
+                            </ul>
+
+                            <p><strong>Application 4D :</strong>
+                            Indicateur sensible aux variations de pression dans le réservoir.</p>
+
+                    </div>
+
+                    <div class="variable-card">
+                        <h4>μ – Module de Cisaillement (Shear Modulus)</h4>
+
+                            <p><strong>Définition :</strong>
+                            Résistance du matériau à la déformation par cisaillement.</p>
+
+                            <p><strong>Relation physique :</strong>
+                            μ = ρ Vs²</p>
+
+                            <p><strong>Unité :</strong> GPa</p>
+
+                            <p><strong>Signification :</strong></p>
+                            <ul>
+                            <li>μ élevé → roche rigide au cisaillement</li>
+                            <li>μ = 0 dans les fluides (les fluides ne supportent pas le cisaillement)</li>
+                            </ul>
+
+                            <p><strong>Application 4D :</strong>
+                            Permet d’identifier les zones saturées en fluide.</p>
+
+                    </div>
+                    <div class="variable-card">
+                        <h4>M – Module contraint (P-wave modulus)</h4>
+
+                            <p><strong>Définition :</strong>
+                            Module élastique associé à la propagation des ondes P.</p>
+
+                            <p><strong>Relation physique :</strong>
+                            M = ρ Vp²</p>
+
+                            <p><strong>Unité :</strong> GPa</p>
+
+                            <p><strong>Application :</strong>
+                            Paramètre central pour l’analyse sismique 4D.</p>
+
+                            <hr>
+
+                            <h4>ρ – Densité</h4>
+
+                            <p><strong>Définition :</strong>
+                            Masse volumique de la roche.</p>
+
+                            <p><strong>Unité :</strong> kg/m³</p>
+
+                            <p><strong>Rôle :</strong>
+                            Intervient directement dans le calcul de M et μ.</p>
+
+                    </div>
+                    
+                </div>
+            </div>
+
+            <div class="company-card fade-in" style="margin-top: 2rem;">
+                <h3>🧱 Variables Spécifiques aux Argiles (Clay Parameters)</h3>
+                <p style="margin-bottom: 1.5rem;"><strong>Dans l'analyse pétrolière, les argiles jouent un rôle critique car elles affectent significativement les propriétés du réservoir :</strong></p>
+
+                <div class="grid">
+                    <div class="card">
+                        <h4 style="color: var(--primary);">KCLAY - Compressibilité des Argiles</h4>
+                        <p><strong>Définition :</strong> Module de compressibilité spécifique aux formations argileuses</p>
+                        <p><strong>Importance :</strong></p>
+                        <ul>
+                            <li>Les argiles sont plus compressibles que les sables</li>
+                            <li>Affecte la stabilité mécanique du réservoir</li>
+                            <li>Impact sur la subsidence (affaissement du terrain)</li>
+                        </ul>
+                        <p><strong>Valeurs typiques :</strong> 10–25 GPa (généralement inférieur aux grès consolidés)</p>
+                        <P><strong>Application 4D :</strong> Influence sur la réponse aux variations de pression.</P>
+                    </div>
+
+                    <div class="card">
+                        <h4 style="color: var(--primary);">MUCLAY - Cisaillement des Argiles</h4>
+                        <p><strong>Définition :</strong> Module de cisaillement des formations argileuses</p>
+                        <p><strong>Importance :</strong></p>
+                        <ul>
+                            <li>Argiles plus déformables que les grès</li>
+                            <li>Zones faibles mécaniquement</li>
+                            <li>Influence sur la fracturation hydraulique</li>
+                        </ul>
+                        <p><strong>Valeurs typiques :</strong> 5-15 GPa (inférieur aux grès consolidés)</p>
+                        <P><strong>Application 4D :</strong> Impact sur la propagation des ondes S et l’interprétation sismique.</P>
+                    </div>
+
+                    <div class="card">
+                        <h4 style="color: var(--primary);">DCLAY - Densité des Argiles</h4>
+                        <p><strong>Définition :</strong> Masse volumique des formations argileuses</p>
+                        <p><strong>Importance :</strong></p>
+                        <ul>
+                            <li>Discrimination lithologique (argile vs sable)</li>
+                            <li>Calcul de porosité effective</li>
+                            <li>Identification de zones imperméables</li>
+                        </ul>
+                        <p><strong>Valeurs typiques :</strong> 2.0-2.6 g/cm³</p>
+                        <P><strong>Application 4D :</strong> Influence directe sur l’impédance acoustique.</P>
+                    </div>
+                </div>
+            </div>
+
+            <div class="company-card fade-in" style="margin-top: 2rem;">
+                <h3>🔄 Processus d'Inversion Sismique 4D</h3>
+                <p><strong>Comment notre application utilise ces paramètres :</strong></p>
+                <ol style="margin-top: 1.5rem; font-size: 1.05rem; line-height: 1.8;">
+                    <li><strong>Acquisition initiale (T₀) :</strong> Sismique 3D de référence avant production</li>
+                    <li><strong>Acquisitions répétées (T₁, T₂...) :</strong> Monitoring pendant l'exploitation</li>
+                    <li><strong>Calcul des différences sismiques:</strong> ΔVp, ΔVs, Δρ entre acquisitions</li>
+                    <li><strong>Inversion ML :</strong> Prédiction des changements ΔK, ΔM, ΔD</li>
+                    <li><strong>Interprétation pétrophysique :</strong>
+                        <ul>
+                            <li>ΔK → Variation de pression du réservoir</li>
+                            <li>ΔM → Modification des propriétés élastiques liées à la saturation</li>
+                            <li>Δρ → Variation de densité associée aux changements de fluide</li>
+                        </ul>
+                    </li>
+                    <li><strong>Décision opérationnelle :</strong> Ajustement des stratégies d'injection/production</li>
+                </ol>
+            </div>
+
+            <div class="company-card fade-in" style="margin-top: 2rem;">
+                <h3>💡 Avantages de l'Approche ML pour l'Analyse 4D</h3>
+                <ul style="font-size: 1.05rem; line-height: 1.8;">
+                    <li><strong>Rapidité :</strong> Réduction significative du temps d’analyse des variations 4D</li>
+                    <li><strong>Précision :</strong> Modèles entraînés sur données réelles internes</li>
+                    <li><strong>Automatisation :</strong> Pipeline intégré de l’acquisition sismique à l’interprétation</li>
+                    <li><strong>Gestion de l'incertitude :</strong> Estimation d’intervalles de confiance </li>
+                    <li><strong>Scalabilité :</strong> Traitement simultané de multiples puits et réservoirs</li>
+                    <li><strong>Apprentissage adaptif :</strong> Mise à jour des modèles avec nouvelles données</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Le Projet -->
+    <section id="projet">
+        <div class="container">
+            <h2 class="section-title">Le Projet</h2>
+            <p class="section-subtitle">Plateforme Cloud multi-utilisateurs avec Machine Learning</p>
+
+            <div class="grid">
+                <div class="card fade-in">
+                    <h3>🎯 Contexte</h3>
+                    <p>Dans l’industrie pétrolière, la prédiction des propriétés pétrophysiques et élastiques est essentielle pour l’exploration et le monitoring des réservoirs.
+
+                    Les approches traditionnelles reposent sur des modèles physiques et des analyses en laboratoire, souvent coûteuses, longues et difficilement industrialisables.
+
+                    L’enjeu est donc d’accélérer et d’automatiser ces analyses grâce à une approche data-driven.
+                    </p>
+                </div>
+                <div class="card fade-in">
+                    <h3>❓ Problématique</h3>
+                    <p>Comment exploiter efficacement les données de puits et sismiques
+                    afin de prédire les propriétés élastiques
+                    et d’automatiser l’inversion sismique 4D,
+                    tout en garantissant robustesse et fiabilité ?
+                    </p>
+                </div>
+                <div class="card fade-in">
+                    <h3>🎯 Objectifs</h3>
+                    <ul>
+                        <li>Développer une plateforme cloud multi-utilisateurs</li>
+                        <li>Implémenter des modèles de Machine Learning performants</li>
+                        <li>Automatiser l’analyse et l’inversion sismique 4D</li>
+                        <li>Réduire significativement les délais d’interprétation</li>
+                        <li>Fournir des outils d’aide à la décision opérationnelle</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="company-card fade-in" style="margin-top: 3rem;">
+                <h3>🔬 Méthodologie</h3>
+                <p><strong>Approche Machine Learning :</strong></p>
+                <ul>
+                    <li><strong>Algorithmes :</strong> LightGBM, XGBoost (Gradient Boosting)</li>
+                    <li><strong>Prétraitement :</strong> Normalisation, gestion valeurs manquantes, feature engineering</li>
+                    <li><strong>Validation :</strong> Cross-validation et séparation chronologique train/test</li>
+                    <li><strong>Optimisation :</strong> tuning des hyperparamètres et régularisation</li>
+                    <li><strong>Evaluation :</strong> métriques R², MAE, RMSE</li>
+                </ul>
+                <br>
+                <p><strong>Inversion Sismique 4D :</strong></p>
+                <ul>
+                    <li>Analyse temporelle des changements de propriétés du réservoir</li>
+                    <li>Intégration de données sismiques multi-temporelles</li>
+                    <li>Calibration avec données de puits pour validation</li>
+                    <li>Visualisation 3D/4D des évolutions temporelles</li>
+                </ul>
+                <h3> Valeur Ajoutée du projet :</h3>
+                <ul>
+                    <li>Accélération des analyses 4D</li>
+                    <li>Automatisation du pipeline d’interprétation</li>
+                    <li>Intégration directe dans un environnement cloud multi-utilisateurs</li>
+                    <li>Amélioration de l’efficacité décisionnelle</li>
+            </div>
+            
+
+            </div>
+            <div class="company-card fade-in" style="margin-top: 2rem;">
+                <h3>🛠️ Technologies Utilisées</h3>
+                <div class="tech-grid">
+                    <div class="tech-item">Python 3.10+</div>
+                    <div class="tech-item">PyQt5</div>
+                    <div class="tech-item">LightGBM</div>
+                    <div class="tech-item">XGBoost</div>
+                    <div class="tech-item">Pandas</div>
+                    <div class="tech-item">NumPy</div>
+                    <div class="tech-item">Scikit-learn</div>
+                    <div class="tech-item">Matplotlib</div>
+                    <div class="tech-item">Excel</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Réalisations -->
+    <section id="realisations">
+        <div class="container">
+            <h2 class="section-title">Réalisations Accomplies</h2>
+            <p class="section-subtitle">Ce qui a été développé et implémenté</p>
+
+            <div class="timeline">
+                <div class="timeline-item fade-in">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="status-badge status-done">✓ Terminé</span>
+                        <h3>Interface Utilisateur PyQt5</h3>
+                        <p>Développement d'une interface graphique complète et professionnelle permettant :</p>
+                        <ul>
+                            <li>Import automatique de logs multi-formats (LAS, Excel)</li>
+                            <li>Visualisation interactive des données géologiques</li>
+                            <li>Configuration des paramètres d'analyse et sélection des modèles</li>
+                            <li>Affichage des résultats en temps réel avec graphiques dynamiques</li>
+                            <li>Export des prédictions sous forme de fichiers Excel</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item fade-in">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="status-badge status-done">✓ Terminé</span>
+                        <h3>Modèles de Machine Learning</h3>
+                        <p>Implémentation et optimisation de modèles performants :</p>
+                        <ul>
+                            <li>LightGBM : Rapidité d'exécution exceptionnelle (< 1s pour 10,000 échantillons)</li>
+                            <li>XGBoost : Précision maximale avec régularisation avancée</li>
+                            <li>Comparaison systématique et sélection du meilleur modèle par contexte géologique</li>
+                            <li>Performance finale : R² = 0.85-0.88 (validation croisée 5-fold)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item fade-in">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="status-badge status-done">✓ Terminé</span>
+                        <h3>Module de Prédiction Élastique</h3>
+                        <p>Développement du module core de prédiction :</p>
+                        <ul>
+                            <li>Prédiction simultanée de Vp, Vs et densité</li>
+                            <li>Calcul automatique des modules élastiques (K, M, λ)</li>
+                            <li>Intervalles de confiance et métriques de fiabilité</li>
+                            <li>Validation croisée avec données réelles TotalEnergies</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item fade-in">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="status-badge status-done">✓ Terminé</span>
+                        <h3>Inversion Sismique 4D</h3>
+                        <p>Implémentation complète du module d'inversion temporelle :</p>
+                        <ul>
+                            <li>Analyse multi-temporelle comparative des acquisitions sismiques</li>
+                            <li>Détection automatique des changements de propriétés (ΔK, ΔM, ΔD)</li>
+                            <li>Intégration avec prédictions ML pour calibration</li>
+                            <li>Visualisation interactive 3D/4D des propriétés élastiques</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="impact">
+    <div class="container">
+        <h2 class="section-title">Impact Industriel</h2>
+
+        <div class="grid">
+            <div class="card fade-in">
+                <h3>⚡ Performance</h3>
+                <p>Analyse réduite de plusieurs heures à quelques secondes grâce au ML optimisé.</p>
+            </div>
+
+            <div class="card fade-in">
+                <h3>💰 Réduction des Coûts</h3>
+                <p>Diminution significative des tests en laboratoire et meilleure priorisation des forages.</p>
+            </div>
+
+            <div class="card fade-in">
+                <h3>📈 Aide à la Décision</h3>
+                <p>Monitoring 4D permettant ajustement dynamique des stratégies d'injection.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Captures d'Écran de projet -->
+    <section id="captures">
+        <div class="container">
+            <h2 class="section-title">Captures d'Écran du Projet</h2>
+            <p class="section-subtitle">Aperçu visuel de l'application et des résultats</p>
+
+            <div class="screenshots-grid-six">
+                <div class="screenshot-item fade-in">
+                    <div class="screenshot-placeholder">
+                        <img src="images/ML interface.png" alt="Interface ML" class="screenshot-img">
+                    </div>
+                    <h3>Interface ML Prediction</h3>
+                    <p>Chargement des logs de puits et configuration des modèles (LightGBM / XGBoost)</p>
+                </div>
+
+                <div class="screenshot-item fade-in">
+                    <div class="screenshot-placeholder">
+                        <img src="images/Clay analyse.png" alt="Clay Analyzer" class="screenshot-img">
+                    </div>
+                    <h3>Clay Analyzer</h3>
+                    <p>Analyse et prédiction des paramètres KCLAY, MUCLAY et DCLAY</p>
+                </div>
+
+                <div class="screenshot-item fade-in">
+                    <div class="screenshot-placeholder">
+                        <img src="images/Analyse 4D.png" alt="Inversion 4D" class="screenshot-img">
+                    </div>
+                    <h3>Inversion Sismique 4D</h3>
+                    <p>Configuration des paramètres temporels et monitoring des variations</p>
+                </div>
+
+                <div class="screenshot-item fade-in">
+                    <div class="screenshot-placeholder">
+                        <img src="images/Adaptation des params en pred manuelle.png" alt="Configuration" class="screenshot-img">
+                    </div>
+                    <h3>Configuration Avancée</h3>
+                    <p>Choix des paramètres, réglages et analyse multi-configurations</p>
+                </div>
+
+                <div class="screenshot-item fade-in">
+                    <div class="screenshot-placeholder">
+                        <img src="images/Reservoir analyse.png" alt="Analyse Réservoir" class="screenshot-img">
+                    </div>
+                    <h3>Analyse Réservoir</h3>
+                    <p>Visualisation des propriétés élastiques et corrélations géophysiques</p>
+                </div>
+
+                <div class="screenshot-item fade-in">
+                    <div class="screenshot-placeholder">
+                        <img src="images/Prediction manuelle.png" alt="Prédiction manuelle" class="screenshot-img">
+                    </div>
+                    <h3>Module de Prédiction</h3>
+                    <p>Comparaison entre approche ML et prédiction manuelle (référence)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Perspectives -->
+    <section id="perspectives">
+        <div class="container">
+            <h2 class="section-title">Travaux Restants & Perspectives</h2>
+            <p class="section-subtitle">Objectifs à finaliser pour la suite</p>
+
+            <div class="timeline">
+
+                <!-- Problèmes à résoudre -->
+                <div class="timeline-item fade-in">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="status-badge status-warning">⚠ À résoudre</span>
+                        <h3>Problèmes identifiés</h3>
+                        <ul>
+                            <li><strong>Résolution du data leakage :</strong> séparation stricte des jeux d’entraînement / test (validation chronologique).</li>
+                            <li><strong>Prévention du surapprentissage :</strong> régularisation, tuning avancé et contrôle de la complexité.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Objectif Cloud -->
+                <div class="timeline-item fade-in">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="status-badge status-progress">☁ En cours</span>
+                        <h3>Rendre l’application Cloud-Based (multi-utilisateurs)</h3>
+                        <ul>
+                            <li>Accès simultané pour plusieurs utilisateurs</li>
+                            <li>Gestion sécurisée des sessions et des droits d’accès</li>
+                            <li>Centralisation des données et des modèles ML</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Industrialisation -->
+                <div class="timeline-item fade-in">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="status-badge status-planned">📋 Planifié</span>
+                        <h3>Déploiement & Industrialisation</h3>
+                        <ul>
+                            <li>Containerisation avec Docker Compose</li>
+                            <li>Orchestration Kubernetes</li>
+                            <li>Mise en place d’un pipeline CI/CD automatisé</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Compétences -->
+    <section id="competences">
+        <div class="container">
+            <h2 class="section-title">Compétences Développées</h2>
+            
+            <div class="grid">
+                <div class="card fade-in">
+                    <h3>💻 Compétences Techniques</h3>
+                    <ul>
+                        <li>Machine Learning avancé (LightGBM, XGBoost, régularisation, tuning)</li>
+                        <li>Détection et prévention du data leakage</li>
+                        <li>Validation chronologique & contrôle du surapprentissage</li>
+                        <li>Python avancé (Pandas, NumPy, Scikit-learn, TensorFlow)</li>
+                        <li>Développement d’interfaces PyQt5</li>
+                        <li>Cloud Computing & API REST</li>
+                        <li>Docker & déploiement multi-utilisateurs</li>
+                    </ul>
+                </div>
+
+                <div class="card fade-in">
+                    <h3>🎯 Compétences Métier</h3>
+                    <ul>
+                        <li>Géophysique appliquée & interprétation sismique</li>
+                        <li>Inversion sismique 3D & 4D</li>
+                        <li>Analyse de logs de puits (well logs)</li>
+                        <li>Propriétés pétrophysiques & paramètres élastiques (K, μ, ρ)</li>
+                        <li>Monitoring réservoir & time-lapse analysis</li>
+                    </ul>
+                </div>
+
+                <div class="card fade-in">
+                    <h3>🤝 Compétences Professionnelles</h3>
+                    <ul>
+                        <li>Gestion de projet en environnement Agile</li>
+                        <li>Collaboration pluridisciplinaire (géophysiciens, IT, data)</li>
+                        <li>Communication technique & vulgarisation scientifique</li>
+                        <li>Résolution de problèmes complexes</li>
+                        <li>Autonomie & prise d’initiative</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conclusion -->
+<section id="conclusion" class="conclusion">
+  <div class="container">
+    <h2 class="section-title">Conclusion</h2>
+
+    <div class="company-card">
+      <h3>🎓 Bilan de l’Alternance chez TotalEnergies</h3>
+
+      <p>
+        Cette expérience d’alternance au sein de TotalEnergies CSTJF Pau a été
+        particulièrement enrichissante, combinant ingénierie des données,
+        Machine Learning et géophysique appliquée.
+      </p>
+
+      <p>
+        J’ai pu développer une application innovante de prédiction des propriétés
+        élastiques à partir de logs de puits, ainsi qu’un module d’inversion sismique 4D.
+        Ces réalisations ont permis d’accélérer significativement les analyses et d’apporter
+        une valeur ajoutée concrète pour la prise de décision opérationnelle.
+      </p>
+
+    </div> 
+
+  </div>
+</section>
+
+    <section id="contact" class="contact-section">
+  <div class="container">
+    <h2 class="section-title">📩 Contact</h2>
+
+    <div class="contact-box">
+      <p><strong>Téléphone :</strong> +33 7 44 17 86 59</p>
+
+      <p><strong>LinkedIn :</strong>
+        <a href="https://www.linkedin.com/in/hiba-el-harrab-58187b216/" target="_blank">
+          linkedin.com/in/hiba-el-harrab
+        </a>
+      </p>
+
+      <p><strong>Email :</strong>
+        <a href="mailto:hiba.el-harrab@totalenergies.com">
+          hiba.el-harrab@totalenergies.com
+        </a>
+      </p>
+
+      <div class="contact-divider"></div>
+
+      <p class="contact-name">EL HARRAB Hiba</p>
+      <p>Polytech Nancy – Université de Lorraine</p>
+      <p>Alternance TotalEnergies Pau 2025–2026</p>
+    </div>
+
+    <p class="thank-you">Merci de votre attention.</p>
+  </div>
+</section>
+
+
+    <div id="lightbox" class="lightbox" aria-hidden="true">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Fermer">×</button>
+        <img id="lightboxImg" class="lightbox-img" src="" alt="">
+        <div id="lightboxCaption" class="lightbox-caption"></div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
